@@ -1,4 +1,4 @@
-# Streamlit Chatbot 
+# AML and Fraud Detection Co-Pilot 
 
 ## Create python virtual environment
 
@@ -18,4 +18,4 @@ OPENAI_API_KEY
 
 ## Run the project
 
-streamlit run streamlit_demo.py
+streamlit run aml_fd_copilot.py
